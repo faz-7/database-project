@@ -1,5 +1,5 @@
 # Database Design Projects 
-This repository contains two academic projects designed as part of the **Database Systems** course at the University of Isfahan (Fall 1403). The projects demonstrate skills in SQL querying and database schema design based on real-world inspired scenarios.
+This repository contains two academic projects designed as part of the **Database Systems** course at the University of Isfahan (Fall 2024). The projects demonstrate skills in SQL querying and database schema design based on real-world inspired scenarios.
 
 ## 📁 Project Structure
 
@@ -29,5 +29,5 @@ This repository contains two academic projects designed as part of the **Databas
 ## 📚 Course Info
 - **Course**: Database Systems
 - **Instructor**: Dr. Maedeh Ashouri
-- **Term**: Fall 1403
+- **Term**: Fall 2024
 - **University**: University of Isfahan
